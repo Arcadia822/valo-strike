@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/valo-strike", "destination": "/index.html" },
+    { "source": "/valo-strike/", "destination": "/index.html" }
+  ]
+}
